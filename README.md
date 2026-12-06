@@ -19,8 +19,7 @@ I'm a student who loves coding and learning new shi daily.
 - **[Quiver Tutoring](https://quivertutoring.com)** - A website for undergraduates to study any commerce related subjects! (Freelance work)
 - **[Zyntrain-AI](https://github.com/Inv-Wolve/Zyntrain-AI)** - An AI powered task manager.
 - **[Skribb AI](https://github.com/Inv-Wolve/Skribb-AI-Notes)** - An AI powered note taker, for both students and professionals!
-<!-- - **[My Portfolio](https://zykro.dev)** - My me page! -->
-<!-- - **[Freelance Frontier](https://freelancefrontier.one/)** - A discord server where freelancers learn to be freelancers, meet clients, participate in events and get opportunities. (Freelance Work) (**My** work isn't released on it yet.) -->
+- **[My Portfolio](https://portfolio.zykro.de)**
 - **[Olaya LK](https://www.olaya.com.lk)** - A clothing ecommerce store. (Freelance Work)
 - **[6 - 7 Detector](https://github.com/Inv-Wolve/6-7-Detector)** - A meme project based on the 6 - 7 meme. Uses video tracker to look for 6 - 7. Beta.
 
